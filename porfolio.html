@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guruprasath | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#1d1d2c,#3b2667);
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        header h1{
+            font-size:40px;
+            font-weight:700;
+        }
+
+        header p{
+            font-size:18px;
+            color:#cfcfcf;
+            margin-top:10px;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:30px;
+            margin-bottom:40px;
+            position:relative;
+        }
+
+        .section-title::after{
+            content:"";
+            width:60px;
+            height:3px;
+            background:#ff4b5c;
+            display:block;
+            margin:10px auto;
+        }
+
+        .about p{
+            max-width:800px;
+            margin:auto;
+            text-align:center;
+            line-height:1.8;
+            color:#e0e0e0;
+        }
+
+        .skills{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .skill-box{
+            background:#2e2e48;
+            padding:15px 30px;
+            border-radius:30px;
+            transition:0.3s;
+        }
+
+        .skill-box:hover{
+            background:#ff4b5c;
+            transform:scale(1.05);
+        }
+
+        .goal p{
+            max-width:800px;
+            margin:auto;
+            text-align:center;
+            line-height:1.8;
+            color:#e0e0e0;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#111;
+            font-size:14px;
+            color:#aaa;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            header h1{
+                font-size:28px;
+            }
+            .section-title{
+                font-size:24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hey! I am Guruprasath J P</h1>
+    <p>Student | Future Entrepreneur | AI Enthusiast</p>
+</header>
+
+<section class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am Guruprasath, a passionate and curious Artificial Intelligence student at 
+        Bannari Amman Institute of Technology. I am currently learning AI, Automation, 
+        and Web Development. I enjoy exploring how technology works and building small 
+        projects to improve my skills. I believe in consistency, discipline, and continuous learning.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">C</div>
+        <div class="skill-box">C++</div>
+        <div class="skill-box">Python</div>
+    </div>
+</section>
+
+<section class="goal">
+    <h2 class="section-title">Career Goal</h2>
+    <p>
+        My career goal is to become a successful entrepreneur by building innovative 
+        technology-based solutions that solve real-world problems. I aim to continuously 
+        learn, improve my skills, and create impactful products in the field of Artificial Intelligence and Automation.
+    </p>
+</section>
+
+<footer>
+    © 2026 Guruprasath J P | All Rights Reserved
+</footer>
+
+</body>
+</html>
